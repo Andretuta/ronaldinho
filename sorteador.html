@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteador de Nomes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Sorteador de Nomes</h1>
+            <p>Adicione os nomes e clique em sortear!</p>
+        </header>
+        
+        <main>
+            <section class="input-section">
+                <div class="input-group">
+                    <input type="text" id="nomeInput" placeholder="Digite um nome..." maxlength="50">
+                    <button id="adicionarBtn">Adicionar</button>
+                </div>
+                
+                <div class="nomes-lista">
+                    <h3>Lista de Participantes:</h3>
+                    <ul id="listaNomes"></ul>
+                    <button id="limparListaBtn" class="btn-secondary">Limpar Lista</button>
+                </div>
+            </section>
+            
+            <section class="sorteio-section">
+                <div class="config-sorteio">
+                    <label for="qtdPosicoes">Quantas posições sortear?</label>
+                    <select id="qtdPosicoes">
+                        <option value="1">1º lugar</option>
+                        <option value="2">Até 2º lugar</option>
+                        <option value="3">Até 3º lugar</option>
+                        <option value="5">Até 5º lugar</option>
+                        <option value="todos">Todos</option>
+                    </select>
+                </div>
+                <button id="sortearBtn" class="btn-primary" disabled>🎲 Sortear Ordem</button>
+                <div id="resultado" class="resultado hidden">
+                    <div class="girando">
+                        <div class="nome-girando" id="nomeGirando"></div>
+                    </div>
+                    <div class="classificacao" id="classificacao">
+                        <h2>🏆 Classificação:</h2>
+                        <ol id="listaClassificados"></ol>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>© 2024 Sorteador de Nomes - Simples e Divertido</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
